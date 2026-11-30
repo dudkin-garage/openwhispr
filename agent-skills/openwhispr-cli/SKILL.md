@@ -37,6 +37,8 @@ Resolution order (first match wins):
 
 When the desktop app starts, it writes `{version, port, token}` to `~/.openwhispr/cli-bridge.json` with mode `0600`. The CLI reads it automatically. If the file is missing or stale, local is treated as unavailable.
 
+**Cleanup:** if you launched the desktop app (or `npm run dev` from a checkout) only to get a local backend, quit it gracefully when you are done (app menu or tray → Quit, or Ctrl+C on the tracked dev task) so its sidecars (Qdrant, llama-server, whisper-server, sherpa-onnx) stop too. Then check that nothing is left listening: `lsof -nP -iTCP -sTCP:LISTEN`. Don't leave an app you started running after your task ends unless the user asks you to, and if they do, report its PID. If the user already had the app open, leave it alone. If you don't need local-only operations, prefer `--remote` to launching the app at all.
+
 ### Remote backend (needs an API key)
 
 Generate a key in the desktop app under **Integrations > API Keys**, then run:
