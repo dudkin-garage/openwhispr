@@ -1,0 +1,23 @@
+agent-skills/openwhispr-cli/SKILL.md
+  s_db1fb27e7b8f5e::t_a091fd661ffc99 40-41
+AGENTS.md
+  s_db1fb27e7b8f5e::t_778c60eecb7b49 1-30
+CLAUDE.md
+  s_db1fb27e7b8f5e::t_a091fd661ffc99 5-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d38a2bb0d567cc94818869490dd3829531e4923b",
+  "prompts": {},
+  "sessions": {
+    "s_db1fb27e7b8f5e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c34880d-a524-4f32-a0fa-c54c51233d68",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maksym Dudkin <lugamax@gmail.com>"
+    }
+  }
+}
